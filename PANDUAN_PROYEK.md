@@ -230,7 +230,7 @@ Business Understanding → Data Understanding → Data Preparation → Modeling 
 | B-17 | Jalankan ulang seluruh script di perangkat sendiri | Pastikan angka di laporan sama dengan output lokal | P1 | 1 jam | 🔲 Belum |
 | B-18 | Daftar pustaka dan sitasi | Referensi algoritma, CRISP-DM, sumber dataset | P2 | 2 jam | 🔲 Belum |
 | B-19 | Slide presentasi | Ringkasan alur, hasil, dan kesimpulan | P2 | 3 jam | 🔲 Belum |
-| B-20 | Demo prediksi sederhana | Form input spesifikasi lalu estimasi harga | P3 | 4 jam | 🔲 Belum |
+| B-20 | Demo prediksi sederhana | Interface Streamlit (`demo_prediksi.py`) untuk input spesifikasi, pilih preset demo, dan bandingkan 3 algoritma | P3 | 4 jam | ✅ Selesai |
 | B-21 | Review akhir | Konsistensi angka, penulisan, format sesuai panduan dosen | P1 | 2 jam | 🔲 Belum |
 
 ---
@@ -277,6 +277,7 @@ Sebuah item dianggap **selesai** bila:
 | `src/preprocessing.py` | Data understanding, cleaning, feature engineering, EDA, split dan pipeline |
 | `src/modeling.py` | Training dan tuning 3 algoritma, simpan model dan `best_model.joblib` (kriteria CV RMSE) |
 | `src/evaluation.py` | Evaluasi di data test, tabel perbandingan, grafik |
+| `demo_prediksi.py` | Interface Streamlit untuk demo estimasi harga & perbandingan 3 algoritma |
 | `data/processed/cleaning_log.csv` | Catatan keputusan cleaning |
 | `data/processed/train.csv` | Data latih (736 baris, 80%) |
 | `data/processed/test.csv` | Data uji (184 baris, 20%) |
