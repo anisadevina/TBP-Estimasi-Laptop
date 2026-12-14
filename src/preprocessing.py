@@ -1483,8 +1483,8 @@ pd.DataFrame(cleaning_log).to_csv(OUT_DIR / "cleaning_log.csv", index=False)
 print("\n[6/6] Train-test split dan preprocessing")
 X = df_model.drop(columns=["Price"])
 y = df_model["Price"]
-numeric_features = X.select_dtypes(include=["number"]).columns.tolist()
-categorical_features = X.select_dtypes(include=["object", "category"]).columns.tolist()
+numeric_features = [c for c in X.select_dtypes(include=["number"]).columns if c != "Touchscreen"]
+categorical_features = X.select_dtypes(include=["object", "category"]).columns.tolist() + ["Touchscreen"]
 
 # Pertahankan skema split dari notebook: 80:20, random_state=42.
 X_train, X_test, y_train, y_test = train_test_split(
